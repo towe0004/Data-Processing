@@ -17,8 +17,7 @@ Project: How do weather conditions influence tourist arrivals in Singapore?
 **What problems I encountered:**
 - The notebook crashed with `IndexError: list index out of range` when loading the CSV.
 - The cause: the latest Kaggle version downloads as an empty archive, so no CSV was found.
-- Fix: pinned the dataset to version 1105.
-
+- Fix: pinned the dataset to version 1105 such that results can be replicated.
 - DS2 and DS3 are not loaded from SingStat directly. They come from Google Sheets copies, so they will not update by themselves and break if the Sheets are removed.
 
 **What I learned:**
@@ -112,3 +111,21 @@ Project: How do weather conditions influence tourist arrivals in Singapore?
 **Which resources did I use:**
 - scikit-learn documentation (regression models, metrics, permutation importance): https://scikit-learn.org/stable/
 - SciPy documentation (F distribution, Wilcoxon signed-rank test): https://docs.scipy.org/doc/scipy/
+
+### 10 December 2026
+
+**What I've worked on:**
+- Made the presentation, which summarise the entire jupyter notebook
+
+**What problems I encountered:**
+- **The notebook has far more detail than a slide can hold.** Fix: each slide makes one point, and the extra detail goes into the speaker notes.
+
+**What I learned:**
+- **Start from the audience.** STB does not need to know how the code works. It needs to know whether weather is useful for planning, so the presentation opens with the question and ends with actions.
+- **Put the finding in the slide title.** "Busy months follow school holidays" tells the audience more than "Seasonal pattern".
+- **"Not rejected" does not mean "no effect".** It is more accurate to say what can be ruled out: effects above about 3% of arrivals for a typical change in weather (one standard deviation).
+- **A result with no link is still useful.** It tells STB to leave weather out of its forecasts, and changes the question from "does weather attract tourists?" to "how do we plan around the weather?"
+
+**Results so far:**
+- The main message is that **weather is the backdrop, not the driver**. The year and the calendar month explain 96.6% of the variation in arrivals, and weather explains only 4.4% of what is left, which is not significant.
+- The five actions for STB: forecast from past arrivals and holidays, run campaigns from February to May, rain-proof the wet months, hold events in the quiet months, and re-run the analysis every year.
